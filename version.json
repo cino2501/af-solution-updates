@@ -1,7 +1,7 @@
 {
-    "versionCode":  8,
-    "versionName":  "1.7",
-    "file":  "AFSolution-1.7.apk",
-    "sha256":  "d72a944554c9a43bdb777063cd56eef1f0caadcaca55575e084bfdced4733df5",
-    "notes":  "Adds the Check for update button."
+    "versionCode":  9,
+    "versionName":  "1.8",
+    "file":  "AFSolution-1.8.apk",
+    "sha256":  "916fbe93e696da21a80f846dcbdd85a1b6de5eff4577c3ae3cf3e300b3706800",
+    "notes":  "IMPORTANT: this version needs an activation code. Printing stops until you enter it. Get your code from Amirul Farihin, 017-3272409, before you update."
 }
